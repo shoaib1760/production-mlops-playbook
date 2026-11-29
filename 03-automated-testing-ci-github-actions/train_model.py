@@ -9,9 +9,7 @@
 #   2. Or trains a fast baseline model to run automated integration & regression tests.
 # =============================================================================
 
-import os
 import joblib
-import numpy as np
 from sklearn.datasets import make_classification
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.pipeline import Pipeline
