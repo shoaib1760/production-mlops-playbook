@@ -18,7 +18,9 @@ jobs:
   lint-and-test:
     name: Run Linting, Pytest Suite & Coverage
     runs-on: ubuntu-latest
-
+    defaults:
+      run:
+        working-directory: ./03-automated-testing-ci-github-actions
     steps:
       # Step 1: Check out repository code
       - name: 📥 Check out repository code
