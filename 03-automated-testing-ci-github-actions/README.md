@@ -55,7 +55,7 @@ You do **not** have to write a machine learning system from scratch! The followi
    - `GET /health`: Healthcheck probe for uptime monitoring.
    - `POST /predict`: Single-sample inference endpoint with strict 5-feature Pydantic validation.
 3. **`test_app.py` (Base Tests)**: 8 starter tests checking status codes, JSON keys, feature shapes, and determinism.
-4. **`.github/workflows/ci.yml` (CI Pipeline)**: GitHub Actions workflow that spins up Ubuntu, sets up Python 3.10, and runs linting.
+4. **Repository-root `.github/workflows/ci.yml` (CI Pipeline)**: GitHub Actions workflow that runs linting, tests, and the coverage gate on Ubuntu with Python 3.10.
 
 ---
 
@@ -238,7 +238,7 @@ TOTAL        58      3    95%
 
 ### Phase 4: Student Task 3 — Enforce Code Coverage Gate in CI
 
-Open **`.github/workflows/ci.yml`**. Look at Step 6:
+Open the repository-root **`.github/workflows/ci.yml`**. GitHub only discovers workflows from this root-level directory. The workflow sets its working directory to `03-automated-testing-ci-github-actions`. Look at the coverage gate:
 
 ```yaml
       # Step 6: Automated Unit & Batch Tests with Code Coverage
